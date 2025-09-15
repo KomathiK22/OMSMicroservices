@@ -1,0 +1,4 @@
+com\springai\inventory\config\SecurityConfig.class
+com\springai\InventoryServiceApplication.class
+com\springai\inventory\config\OpenApiConfig.class
+com\springai\inventory\config\RedisConfig.class

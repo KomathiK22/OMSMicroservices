@@ -1,0 +1,11 @@
+com\springai\product\config\OpenApiConfig.class
+com\springai\product\service\ProductService.class
+com\springai\product\service\ProductService$ProductStatistics$ProductStatisticsBuilder.class
+com\springai\product\repository\ProductRepository.class
+com\springai\product\model\Product.class
+com\springai\product\config\RedisConfig.class
+com\springai\product\config\SecurityConfig.class
+com\springai\product\model\Product$ProductBuilder.class
+com\springai\ProductServiceApplication.class
+com\springai\product\service\ProductService$ProductStatistics.class
+com\springai\product\controller\ProductController.class

@@ -1,0 +1,8 @@
+com\springai\order\model\Order$OrderBuilder.class
+com\springai\order\model\OrderItem$OrderItemBuilder.class
+com\springai\order\service\OrderService.class
+com\springai\order\repository\OrderRepository.class
+com\springai\order\model\OrderItem.class
+com\springai\order\controller\OrderController.class
+com\springai\order\model\Order.class
+com\springai\OrderServiceApplication.class
